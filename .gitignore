@@ -1,0 +1,12 @@
+build/
+trace/
+*.user
+*.suo
+*.vcxproj.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.lib
+*.dll
+*.log
